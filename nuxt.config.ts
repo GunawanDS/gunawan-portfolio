@@ -6,6 +6,16 @@ export default defineNuxtConfig({
     client: false,
     server: false,
   },
+  vite: {
+    css: {
+      modules: {
+        generateScopedName:
+          process.env.NODE_ENV === 'production'
+            ? '_[hash:base64:7]'
+            : '[local]_[hash:base64:4]',
+      },
+    },
+  },
   typescript: {
     tsConfig: {
       compilerOptions: {
