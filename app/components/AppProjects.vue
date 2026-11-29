@@ -49,23 +49,23 @@ const projects = computed(() => t.value.projects.items)
               <span class="role-badge-value">{{ project.role || 'Fullstack Developer' }}</span>
             </div>
 
-            <div class="project-details">
-              <div class="project-detail">
+            <div class="project-details-grid row g-3 g-md-4 mt-1">
+              <div class="project-detail col-12 col-md-6">
                 <h4>{{ t.projects.labels.context }}</h4>
                 <p>{{ project.context }}</p>
               </div>
 
-              <div class="project-detail">
+              <div class="project-detail col-12 col-md-6">
                 <h4>{{ t.projects.labels.challenge }}</h4>
                 <p>{{ project.challenge }}</p>
               </div>
 
-              <div class="project-detail">
+              <div class="project-detail col-12 col-md-6">
                 <h4>{{ t.projects.labels.approach }}</h4>
                 <p>{{ project.approach }}</p>
               </div>
 
-              <div class="project-detail">
+              <div class="project-detail col-12 col-md-6">
                 <h4>{{ t.projects.labels.contribution }}</h4>
                 <ul>
                   <li

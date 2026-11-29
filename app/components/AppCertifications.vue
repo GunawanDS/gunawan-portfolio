@@ -21,11 +21,14 @@ const languages = computed(() => t.value.certifications.languages)
         </p>
       </div>
 
-      <div class="certifications-grid">
-        <article
+      <div class="row g-3 g-md-4">
+        <div
           v-for="item in certifications"
           :key="item.name"
-          v-reveal class="certification-card"
+          class="col-12 col-md-6 col-lg-4"
+        >
+        <article
+          v-reveal class="certification-card h-full"
         >
           <div class="certification-card-top">
             <div class="certification-logo">
@@ -62,10 +65,12 @@ const languages = computed(() => t.value.certifications.languages)
             </button>
           </div>
         </article>
+        </div>
       </div>
 
-      <div class="additional-qualifications">
-        <article v-reveal class="qualification-card">
+      <div class="row g-4 mt-4">
+        <div class="col-12 col-md-6">
+        <article v-reveal class="qualification-card h-full">
           <p class="section-eyebrow">{{ t.certifications.competenciesEyebrow }}</p>
           <h3>{{ t.certifications.competenciesTitle }}</h3>
 
@@ -76,8 +81,10 @@ const languages = computed(() => t.value.certifications.languages)
             </li>
           </ul>
         </article>
+        </div>
 
-        <article v-reveal class="qualification-card">
+        <div class="col-12 col-md-6">
+        <article v-reveal class="qualification-card h-full">
           <p class="section-eyebrow">{{ t.certifications.languagesEyebrow }}</p>
           <h3>{{ t.certifications.languagesTitle }}</h3>
 
@@ -90,6 +97,7 @@ const languages = computed(() => t.value.certifications.languages)
             <span class="language-level">{{ language.level }}</span>
           </div>
         </article>
+        </div>
       </div>
 
     </div>

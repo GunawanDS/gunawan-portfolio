@@ -14,11 +14,14 @@ const education = computed(() => t.value.education.items)
         </h2>
       </div>
 
-      <div class="education-list">
-        <article
+      <div class="row g-4">
+        <div
           v-for="item in education"
           :key="item.institution"
-          v-reveal class="education-card"
+          class="col-12 col-md-6"
+        >
+        <article
+          v-reveal class="education-card h-full rounded-2xl border border-(--color-border) bg-(--color-surface-card) p-7"
         >
           <div class="education-marker">
             <span></span>
@@ -37,6 +40,7 @@ const education = computed(() => t.value.education.items)
             </span>
           </div>
         </article>
+        </div>
       </div>
     </div>
   </section>

@@ -8,18 +8,13 @@ const services = computed(() => t.value?.hero?.services ?? [])
 
 <template>
   <section id="home" class="hero-section">
-    <div class="hero-container">
-
-      <!-- Main Content -->
-      <div class="hero-content">
-
-        <!-- Status -->
-        <div class="hero-status">
+    <div class="container">
+      <div class="row g-4 g-lg-5 align-items-center">
+      <div class="hero-content col-12 col-lg-7">
+        <div class="hero-status inline-flex items-center gap-2.5 rounded-full border border-(--color-border) bg-(--color-surface-card) px-3.5 py-1.5 text-xs font-semibold text-(--color-text)">
           <span class="status-indicator"></span>
           <span>{{ t?.hero?.status }}</span>
         </div>
-
-        <!-- Introduction -->
         <p class="hero-greeting">
           {{ t?.hero?.greeting }}
         </p>
@@ -27,19 +22,13 @@ const services = computed(() => t.value?.hero?.services ?? [])
         <h1 class="hero-title">
           Gunawan Dzakwan Sholeh
         </h1>
-
-        <!-- Professional Headline -->
         <h2 class="hero-subtitle">
           {{ t?.hero?.headline }}
           <span>{{ t?.hero?.headlineHighlight }}</span>
         </h2>
-
-        <!-- Description -->
         <p class="hero-description">
           {{ t?.hero?.description }}
         </p>
-
-        <!-- Action Buttons -->
         <div class="hero-actions">
           <button
             type="button"
@@ -75,51 +64,44 @@ const services = computed(() => t.value?.hero?.services ?? [])
         </div>
 
       </div>
-
-      <!-- Professional Overview -->
+      <div class="col-12 col-lg-5">
       <aside
-        class="hero-panel"
+        class="hero-panel rounded-2xl border border-(--color-border) bg-(--color-surface-card) p-6"
         :aria-label="t?.hero?.overview"
       >
-
-        <!-- Panel Header -->
-        <div class="hero-panel-header">
-          <span>{{ t?.hero?.overview }}</span>
+        <div class="hero-panel-header flex items-center justify-between border-b border-(--color-border) pb-4">
+          <span class="text-xs font-bold tracking-widest uppercase text-(--color-secondary)">{{ t?.hero?.overview }}</span>
 
           <span
-            class="hero-panel-icon"
+            class="hero-panel-icon text-(--color-secondary)"
             aria-hidden="true"
           >
-            ✳
+            ✦
           </span>
         </div>
-
-        <!-- Professional Services -->
-        <div class="hero-panel-content">
+        <div class="hero-panel-content divide-y divide-(--color-border)">
           <div
             v-for="(service, index) in services"
             :key="index"
-            class="hero-focus"
+            class="hero-focus flex items-start gap-3.5 py-4"
           >
-            <span class="hero-focus-number">
-              {{ String(index + 1).padStart(2, '0') }}
-            </span>
+            <span class="mt-2 size-2 shrink-0 rounded-full bg-(--color-secondary)" aria-hidden="true"></span>
 
             <div class="hero-focus-content">
-              <h3>{{ service.title }}</h3>
-              <p>{{ service.description }}</p>
+              <h3 class="text-sm font-bold text-(--color-heading)">{{ service.title }}</h3>
+              <p class="mt-1 text-xs leading-relaxed text-(--color-muted)">{{ service.description }}</p>
             </div>
           </div>
         </div>
-
-        <!-- Panel Footer -->
-        <div class="hero-panel-footer">
+        <div class="hero-panel-footer flex items-center justify-between border-t border-(--color-border) pt-4 text-xs text-(--color-muted)">
           <span>{{ t?.hero?.location }}</span>
-          <span>{{ t?.hero?.specialty }}</span>
+          <span class="font-semibold text-(--color-secondary)">{{ t?.hero?.specialty }}</span>
         </div>
 
       </aside>
+      </div>
 
+      </div>
     </div>
   </section>
 </template>

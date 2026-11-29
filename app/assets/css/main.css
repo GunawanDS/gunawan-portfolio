@@ -1,15 +1,3 @@
-
-/* =====================================================
-   GUNAWAN PORTFOLIO
-   MAIN STYLESHEET
-   Theme: Slate & Teal
-   ===================================================== */
-
-
-/* =====================================================
-   01. GLOBAL FOUNDATION
-   ===================================================== */
-
 *,
 *::before,
 *::after {
@@ -95,11 +83,6 @@ ol {
   color: #ffffff;
 }
 
-
-/* =====================================================
-   02. GLOBAL LAYOUT
-   ===================================================== */
-
 .container,
 .navbar,
 .hero-container,
@@ -142,10 +125,6 @@ section {
   line-height: 1.2;
   letter-spacing: -1px;
 }
-
-/* =====================================================
-   03. NAVIGATION
-   ===================================================== */
 
 .site-header {
   position: sticky;
@@ -213,11 +192,6 @@ section {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-small);
 }
-
-
-/* =====================================================
-   04. HERO SECTION
-   ===================================================== */
 
 .hero-section {
   min-height: 680px;
@@ -376,9 +350,6 @@ section {
   color: var(--color-secondary);
 }
 
-
-/* Hero Professional Panel */
-
 .hero-panel {
   width: 100%;
   max-width: 480px;
@@ -447,17 +418,11 @@ section {
   border-top: 1px solid var(--color-border);
 }
 
-
-/* =====================================================
-   05. ABOUT SECTION
-   ===================================================== */
-
 .about-section {
   background: var(--color-section-tinted);
   overflow: hidden;
 }
 
-/* Decorative background blob */
 .about-section::before {
   content: '';
   position: absolute;
@@ -475,8 +440,6 @@ section {
   gap: 72px;
 }
 
-/* ---- Left column ---- */
-
 .about-left {
   min-width: 0;
 }
@@ -491,8 +454,6 @@ section {
 .about-description p:last-child {
   margin-bottom: 0;
 }
-
-/* ---- Stats row ---- */
 
 .about-stats {
   display: grid;
@@ -537,8 +498,6 @@ section {
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
-
-/* ---- Right column: highlights ---- */
 
 .about-highlights {
   display: grid;
@@ -612,7 +571,6 @@ section {
   line-height: 1.75;
 }
 
-/* Accent bar at the bottom of each highlight card */
 .about-highlight-bar {
   position: absolute;
   bottom: 0;
@@ -627,11 +585,6 @@ section {
 .about-highlight:hover .about-highlight-bar {
   width: 100%;
 }
-
-
-/* =====================================================
-   06. EXPERIENCE SECTION
-   ===================================================== */
 
 .experience-section {
   background: var(--color-section-tinted);
@@ -751,11 +704,6 @@ section {
   font-size: 12px;
 }
 
-
-/* =====================================================
-   07. PROJECTS SECTION
-   ===================================================== */
-
 .projects-section {
   background: transparent;
 }
@@ -847,13 +795,15 @@ section {
   margin-top: auto;
 }
 
-.project-details h4 {
+.project-details h4,
+.project-detail h4 {
   margin: 0 0 10px;
   color: var(--color-heading);
   font-size: 13px;
 }
 
-.project-details p {
+.project-details p,
+.project-detail p {
   margin: 0;
   color: var(--color-muted);
   font-size: 13px;
@@ -960,10 +910,6 @@ section {
 .project-detail-btn:hover .btn-arrow {
   transform: translateX(4px);
 }
-
-/* =====================================================
-   PROJECT DETAIL MODAL (DRAWER / OVERLAY)
-   ===================================================== */
 
 .project-modal-backdrop {
   position: fixed;
@@ -1157,7 +1103,6 @@ section {
   line-height: 1.8;
 }
 
-/* Architecture Flow Diagram */
 .arch-flow-diagram {
   padding: 24px;
   background: var(--color-surface-card);
@@ -1293,7 +1238,6 @@ section {
   margin-bottom: 4px;
 }
 
-/* Data Flow Grid */
 .dataflow-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1326,7 +1270,6 @@ section {
   margin-bottom: 6px;
 }
 
-/* Deep Technical Contributions Grid */
 .contributions-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -1419,10 +1362,6 @@ section {
   opacity: 0;
 }
 
-/* =====================================================
-   08. SKILLS & TECHNOLOGIES SECTION
-   ===================================================== */
-
 .skills-section {
   background: var(--color-section-tinted);
 }
@@ -1438,189 +1377,6 @@ section {
   font-size: 15px;
   line-height: 1.8;
 }
-
-
-/* =====================================================
-   TECHNOLOGY CATEGORIES
-   ===================================================== */
-
-.technology-categories {
-  display: grid;
-  gap: 42px;
-}
-
-.technology-category {
-  min-width: 0;
-}
-
-.technology-category-heading {
-  margin-bottom: 20px;
-}
-
-.technology-category-heading h3 {
-  margin: 0 0 6px;
-  color: var(--color-heading);
-  font-size: 19px;
-  font-weight: 700;
-}
-
-.technology-category-heading p {
-  margin: 0;
-  color: var(--color-muted);
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-
-/* =====================================================
-   TECHNOLOGY GRID
-   ===================================================== */
-
-.technology-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-  margin: 0;
-}
-
-.technology-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-
-  min-height: 145px;
-  padding: 22px 16px;
-
-  background: var(--color-surface-card);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-medium);
-  box-shadow: var(--shadow-small);
-
-  transition:
-    transform var(--transition-default),
-    border-color var(--transition-default),
-    background var(--transition-default),
-    box-shadow var(--transition-default);
-}
-
-.technology-card:hover {
-  transform: translateY(-5px);
-  background: var(--color-surface-light);
-  border-color: var(--color-primary);
-  box-shadow: var(--shadow-glow);
-}
-
-
-/* Technology Icons */
-
-.technology-icon {
-  display: grid;
-  place-items: center;
-  width: 52px;
-  height: 52px;
-}
-
-.technology-icon i {
-  display: inline-block;
-  font-size: 42px;
-  line-height: 1;
-  font-style: normal;
-}
-
-.technology-symbol {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-
-  color: var(--color-secondary);
-  background: var(--color-body-gradient-secondary);
-  border: 1px solid rgba(var(--secondary-rgb), 0.2);
-  border-radius: 12px;
-
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.technology-icon .devicon-github-original {
-  color: var(--color-heading);
-}
-
-
-/* =====================================================
-   CURRENTLY EXPLORING
-   ===================================================== */
-
-.learning-section {
-  margin-top: 64px;
-}
-
-.learning-heading {
-  margin-bottom: 20px;
-}
-
-.learning-heading h3 {
-  margin: 0;
-  color: var(--color-heading);
-  font-size: 24px;
-}
-
-.learning-eyebrow {
-  margin: 0 0 12px;
-  color: var(--color-secondary);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.learning-card {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-
-  padding: 28px;
-
-  background: var(--color-surface-card);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-large);
-  box-shadow: var(--shadow-small);
-}
-
-.learning-technology {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-
-  width: 76px;
-  height: 76px;
-
-  background: rgba(var(--secondary-rgb), 0.06);
-  border: 1px solid var(--color-border);
-  border-radius: 18px;
-}
-
-.learning-technology i {
-  font-size: 48px;
-}
-
-.learning-content h3 {
-  margin: 0 0 8px;
-  color: var(--color-heading);
-  font-size: 22px;
-}
-
-.learning-content p {
-  margin: 0;
-  color: var(--color-muted);
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* =====================================================
-   09. EDUCATION SECTION
-   ===================================================== */
 
 .education-section {
   background: transparent;
@@ -1676,12 +1432,6 @@ section {
   font-size: 13px;
 }
 
-
-
-/* =====================================================
-   10. CERTIFICATIONS SECTION
-   ===================================================== */
-
 .certifications-section {
   background: var(--color-section-tinted);
 }
@@ -1698,7 +1448,6 @@ section {
   line-height: 1.8;
 }
 
-/* Certification Grid */
 .certifications-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1817,7 +1566,6 @@ section {
   opacity: 0.8;
 }
 
-/* Additional Qualifications */
 .additional-qualifications {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1882,10 +1630,6 @@ section {
   font-size: 12px;
   font-weight: 700;
 }
-
-/* =====================================================
-   11. CONTACT SECTION
-   ===================================================== */
 
 .contact-section {
   background: var(--color-section-tinted);
@@ -2084,11 +1828,6 @@ section {
   color: #ef4444;
 }
 
-
-/* =====================================================
-   12. FOOTER
-   ===================================================== */
-
 .site-footer {
   padding: 28px 0;
   background: transparent;
@@ -2149,11 +1888,6 @@ section {
   transform: translateY(-2px);
 }
 
-
-/* =====================================================
-   13. ACCESSIBILITY
-   ===================================================== */
-
 .skip-link {
   position: absolute;
   top: -100px;
@@ -2175,11 +1909,6 @@ section {
   outline: 2px solid var(--color-secondary);
   outline-offset: 4px;
 }
-
-/* =====================================================
-   NAVBAR SETTINGS
-   Language & Theme Switcher
-   ===================================================== */
 
 .navbar-settings-item {
   display: flex;
@@ -2241,8 +1970,6 @@ section {
   transform: rotate(12deg);
 }
 
-/* Mobile Navigation Settings */
-
 @media (max-width: 768px) {
   .navbar-settings-item {
     justify-content: flex-start;
@@ -2254,17 +1981,6 @@ section {
   }
 }
 
-
-
-/* =====================================================
-   END OF MAIN STYLESHEET
-   ===================================================== */
-
-
-/* =====================================================
-   14. HERO — SECONDARY ACTION (DOWNLOAD CV)
-   ===================================================== */
-
 .hero-button-ghost {
   color: var(--color-secondary);
   background: transparent;
@@ -2275,11 +1991,6 @@ section {
   background: rgba(var(--secondary-rgb), 0.1);
   border-color: var(--color-secondary);
 }
-
-
-/* =====================================================
-   15. DOCUMENT BUTTONS (VIEW CERTIFICATE / PROOF)
-   ===================================================== */
 
 .doc-button {
   display: inline-flex;
@@ -2325,11 +2036,6 @@ section {
   gap: 12px;
   width: 100%;
 }
-
-
-/* =====================================================
-   16. DOCUMENT VIEWER (VIEW ONLY, ZOOMABLE)
-   ===================================================== */
 
 .viewer {
   position: fixed;
@@ -2439,8 +2145,7 @@ section {
   flex-direction: column;
   align-items: center;
 
-  /* Mencegah seleksi / drag gambar dokumen */
-  user-select: none;
+    user-select: none;
   -webkit-user-select: none;
 }
 
@@ -2479,8 +2184,7 @@ section {
   position: absolute;
   inset: 0;
   z-index: 5;
-  pointer-events: none; /* Allows scrolling inside iframe */
-}
+  pointer-events: none; }
 
 .viewer-message {
   margin: 48px 0;
@@ -2523,11 +2227,6 @@ section {
   }
 }
 
-
-/* =====================================================
-   17. MOTION — SCROLL REVEAL & HERO ENTRANCE
-   ===================================================== */
-
 .reveal {
   opacity: 0;
   transform: translateY(28px);
@@ -2545,12 +2244,10 @@ section {
 .reveal:nth-child(3) { transition-delay: 140ms; }
 .reveal:nth-child(4) { transition-delay: 210ms; }
 
-/* Setelah muncul, hover card tetap responsif */
 .reveal.is-visible:hover {
   transition-delay: 0ms;
 }
 
-/* Crisp Real-Page Circular Reveal Theme Transition (Telegram / VitePress style) */
 html.is-vt-active *,
 html.is-vt-active *::before,
 html.is-vt-active *::after {
@@ -2597,7 +2294,6 @@ html.is-vt-active *::after {
   transform: rotate(45deg) scale(0.75);
 }
 
-/* Floating Back-to-Top Button with Scroll Progress Ring */
 .back-to-top {
   position: fixed;
   right: 28px;
@@ -2710,11 +2406,6 @@ html.is-vt-active *::after {
   }
 }
 
-
-/* =====================================================
-   18. SINGLE-PAGE PER-VIEW ARCHITECTURE & TRANSITIONS
-   ===================================================== */
-
 .site-wrapper {
   min-height: 100vh;
   display: flex;
@@ -2735,7 +2426,6 @@ html.is-vt-active *::after {
   width: 100%;
 }
 
-/* Page Transition: Smooth fade and subtle scale/slide */
 .page-fade-enter-active,
 .page-fade-leave-active {
   transition: opacity 0.3s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.3s cubic-bezier(0.2, 0.9, 0.3, 1);
@@ -2750,10 +2440,6 @@ html.is-vt-active *::after {
   opacity: 0;
   transform: translateY(-12px);
 }
-
-/* =====================================================
-   19. TOPBAR & DESKTOP PILL NAVIGATION (FLOATING DOCKED ISLAND)
-   ===================================================== */
 
 .topbar {
   position: fixed;
@@ -2789,7 +2475,6 @@ html.is-vt-active *::after {
   pointer-events: auto;
 }
 
-/* Floating Glass Capsule on Brand */
 .topbar-brand {
   display: inline-flex;
   align-items: center;
@@ -2827,7 +2512,6 @@ html.is-vt-active *::after {
   color: var(--color-primary);
 }
 
-/* Desktop Navigation Bar - Floating Island Pill */
 .topbar-desktop-nav {
   display: flex;
   align-items: center;
@@ -2930,7 +2614,6 @@ html.is-vt-active *::after {
   color: var(--color-primary);
 }
 
-/* Floating Glass Menu Trigger Button (Top Right / Always Accessible) */
 .menu-toggle {
   position: relative;
   display: flex;
@@ -2974,10 +2657,6 @@ html.is-vt-active *::after {
   transform: translateY(-3.5px) rotate(-45deg);
 }
 
-/* =====================================================
-   20. FULLSCREEN MODERN MENU OVERLAY
-   ===================================================== */
-
 .menu-overlay {
   position: fixed;
   inset: 0;
@@ -3011,7 +2690,6 @@ html.is-vt-active *::after {
   pointer-events: none;
 }
 
-/* Dedicated Close Button (like erickdeo.vercel.app circular frosted close) */
 .menu-close-btn {
   position: fixed;
   top: 24px;
@@ -3253,11 +2931,6 @@ html.is-vt-active *::after {
   transform: translate(1.5px, -1.5px);
 }
 
-/* =====================================================
-   21. UNIFIED EDITORIAL BADGES, BUBBLES & BUTTONS
-   ===================================================== */
-
-/* Neutral, cohesive tech pills & status badges (no neon/AI glow) */
 .experience-technologies span,
 .technology-tag,
 .modal-tech-tag,
@@ -3327,7 +3000,6 @@ html.is-vt-active *::after {
   transform: scale(0.97);
 }
 
-/* Consistent crisp border-radius on all buttons */
 .hero-button,
 .contact-cta,
 .project-detail-btn,
@@ -3336,12 +3008,121 @@ html.is-vt-active *::after {
   border-radius: 10px;
 }
 
-/* Responsive adjust */
+.preloader-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: var(--color-background);
+  transition:
+    opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.preloader-backdrop.is-closing {
+  opacity: 0;
+  transform: scale(1.02);
+  pointer-events: none;
+}
+
+.preloader-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+
+.preloader-logo-wrap {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-spinner-ring {
+  position: absolute;
+  inset: 0;
+  animation: preloader-arc-spin 1.1s linear infinite;
+}
+
+@keyframes preloader-arc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.preloader-spinner-track {
+  stroke: var(--color-border);
+}
+
+.preloader-spinner-arc {
+  stroke: var(--color-primary);
+}
+
+.preloader-monogram {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-heading);
+}
+
+.preloader-monogram-dot {
+  fill: var(--color-primary);
+}
+
+.preloader-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.preloader-author {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: var(--color-heading);
+}
+
+.preloader-sub {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+.preloader-progress-track {
+  width: 140px;
+  height: 2px;
+  margin-top: 2px;
+  background: var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.preloader-progress-bar {
+  width: 100%;
+  height: 100%;
+  background: var(--color-primary);
+  transform-origin: left center;
+  will-change: transform;
+}
+
 @media (max-width: 1080px) {
   .topbar-desktop-nav {
     display: none;
   }
 }
-
-
-

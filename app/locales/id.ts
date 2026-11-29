@@ -564,7 +564,7 @@ export default {
     categories: [
       {
         title: 'Bahasa Pemrograman',
-        description: 'Bahasa yang digunakan untuk membangun logika aplikasi dan sistem backend.',
+        description: 'Bahasa yang digunakan untuk membangun logika aplikasi, backend, dan aplikasi mobile.',
         technologies: [
           { name: 'PHP', icon: 'devicon-php-plain colored' },
           { name: 'JavaScript', icon: 'devicon-javascript-plain colored' },
@@ -572,33 +572,64 @@ export default {
           { name: 'Python', icon: 'devicon-python-plain colored' },
           { name: 'Go', icon: 'devicon-go-original-wordmark colored' },
           { name: 'Java', icon: 'devicon-java-plain colored' },
-          { name: 'SQL', symbol: 'SQL' },
+          { name: 'Kotlin', icon: 'devicon-kotlin-plain colored' },
         ],
       },
       {
-        title: 'Framework & Library',
-        description: 'Framework dan library untuk pengembangan web dan mobile modern.',
+        title: 'Frontend & UI',
+        description: 'Teknologi dan framework untuk membangun antarmuka web modern yang responsif.',
         technologies: [
-          { name: 'Laravel', icon: 'devicon-laravel-plain colored' },
-          { name: '.NET', icon: 'devicon-dotnetcore-plain colored' },
-          { name: 'NestJS', icon: 'devicon-nestjs-original colored' },
-          { name: 'Express.js', icon: 'devicon-express-original' },
+          { name: 'HTML5', icon: 'devicon-html5-plain colored' },
+          { name: 'CSS3', icon: 'devicon-css3-plain colored' },
+          { name: 'Tailwind CSS', icon: 'devicon-tailwindcss-original colored' },
+          { name: 'Bootstrap', icon: 'devicon-bootstrap-plain colored' },
           { name: 'Vue.js', icon: 'devicon-vuejs-plain colored' },
           { name: 'Nuxt.js', icon: 'devicon-nuxtjs-plain colored' },
           { name: 'React.js', icon: 'devicon-react-original colored' },
-          { name: 'React Native', icon: 'devicon-react-original colored' },
           { name: 'Next.js', icon: 'devicon-nextjs-plain' },
           { name: 'jQuery', icon: 'devicon-jquery-plain colored' },
         ],
       },
       {
+        title: 'Backend & Mobile',
+        description: 'Framework server-side dan pengembangan aplikasi mobile lintas platform.',
+        technologies: [
+          { name: 'Laravel', icon: 'devicon-laravel-plain colored' },
+          { name: '.NET', icon: 'devicon-dotnetcore-plain colored' },
+          { name: 'NestJS', icon: 'devicon-nestjs-original colored' },
+          { name: 'Express.js', icon: 'devicon-express-original' },
+          { name: 'React Native', icon: 'devicon-react-original colored' },
+          { name: 'Flutter', icon: 'devicon-flutter-plain colored' },
+        ],
+      },
+      {
+        title: 'IDE & Development Tools',
+        description: 'Lingkungan pengembangan (IDE) yang digunakan untuk aplikasi web, mobile, dan desktop.',
+        technologies: [
+          { name: 'VS Code', icon: 'devicon-vscode-plain colored' },
+          { name: 'Visual Studio', icon: 'devicon-visualstudio-plain colored' },
+          { name: 'NetBeans', svgIcon: 'netbeans' },
+        ],
+      },
+      {
         title: 'Database',
-        description: 'Manajemen database relasional dan penanganan data.',
+        description: 'Manajemen database relasional, query SQL, dan pengelolaan data.',
         technologies: [
           { name: 'PostgreSQL', icon: 'devicon-postgresql-plain colored' },
           { name: 'MySQL', icon: 'devicon-mysql-original colored' },
           { name: 'MariaDB', icon: 'devicon-mariadb-original colored' },
+          { name: 'SQL Server', icon: 'devicon-microsoftsqlserver-plain colored' },
           { name: 'Oracle', icon: 'devicon-oracle-original colored' },
+        ],
+      },
+      {
+        title: 'AI Tools & Workflow',
+        description: 'Asisten AI yang dimanfaatkan untuk produktivitas pengembangan, arsitektur, dan pemecahan masalah.',
+        technologies: [
+          { name: 'ChatGPT', svgIcon: 'chatgpt' },
+          { name: 'Claude', svgIcon: 'claude' },
+          { name: 'Gemini', svgIcon: 'gemini' },
+          { name: 'DeepSeek', svgIcon: 'deepseek' },
         ],
       },
       {

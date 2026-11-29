@@ -86,7 +86,10 @@ onBeforeUnmount(() => {
       >
         <div class="viewer-panel">
           <header class="viewer-toolbar">
-            <h2 class="viewer-title">{{ current.title }}</h2>
+            <div class="viewer-title-group">
+              <span class="viewer-badge">{{ t.certifications.badge }}</span>
+              <h2 class="viewer-title">{{ current.title }}</h2>
+            </div>
 
             <div class="viewer-controls">
               <button
@@ -97,7 +100,9 @@ onBeforeUnmount(() => {
                 :title="t.viewer.zoomOut"
                 @click="zoomOut"
               >
-                −
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
               </button>
 
               <button
@@ -117,8 +122,13 @@ onBeforeUnmount(() => {
                 :title="t.viewer.zoomIn"
                 @click="zoomIn"
               >
-                +
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
               </button>
+
+              <span class="viewer-divider" aria-hidden="true" />
 
               <button
                 ref="closeButton"
@@ -128,7 +138,9 @@ onBeforeUnmount(() => {
                 :title="t.viewer.close"
                 @click="close"
               >
-                ✕
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
               </button>
             </div>
           </header>
@@ -143,17 +155,18 @@ onBeforeUnmount(() => {
             <div v-else-if="status === 'error'" class="viewer-message">
               {{ t.viewer.error }}
             </div>
-
-            <!-- PDF Render Container with Zoom Transform & Shield -->
             <div
               class="viewer-content-wrapper"
-              :class="{ 'is-hidden': status === 'error' }"
+              :class="{
+                'is-hidden': status === 'error',
+                'is-loading': status === 'loading',
+                'is-ready': status === 'ready',
+              }"
             >
               <div
                 class="viewer-zoom-container"
                 :style="{ transform: `scale(${zoom})`, transformOrigin: 'top center' }"
               >
-                <!-- Native Browser PDF Embed with toolbar hidden -->
                 <iframe
                   :src="`${current.src}#toolbar=0&navpanes=0&scrollbar=1&view=Fit`"
                   class="viewer-frame"
@@ -162,7 +175,6 @@ onBeforeUnmount(() => {
                   @error="onIframeError"
                 />
               </div>
-              <!-- Invisible Shield Layer to block direct context-menu / save-as -->
               <div class="viewer-shield" @contextmenu.prevent />
             </div>
           </div>

@@ -55,6 +55,7 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="site-wrapper">
+    <AppPreloader />
     <AppNavbar />
 
     <main id="main-content" class="main-view">

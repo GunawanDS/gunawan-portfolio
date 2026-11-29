@@ -83,7 +83,13 @@ onBeforeUnmount(() => {
       </button>
 
       <div class="topbar-actions">
-        <div class="language-switcher" role="group" aria-label="Language">
+        <div
+          class="language-switcher"
+          :class="{ 'is-id': locale === 'id' }"
+          role="group"
+          aria-label="Language"
+        >
+          <span class="language-slider" aria-hidden="true" />
           <button
             type="button"
             :class="{ active: locale === 'en' }"
@@ -138,8 +144,6 @@ onBeforeUnmount(() => {
       </div>
     </div>
   </header>
-
-  <!-- Fullscreen Interactive Menu -->
   <div
     id="site-menu"
     class="menu-overlay"
@@ -148,8 +152,6 @@ onBeforeUnmount(() => {
     :inert="!isOpen"
   >
     <div class="menu-mesh-bg" aria-hidden="true" />
-
-    <!-- Dedicated Close Button in Overlay (Right Top) -->
     <button
       type="button"
       class="menu-close-btn"

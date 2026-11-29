@@ -11,6 +11,7 @@ const SAFE_PREFIXES = [
   'viewer-',
   'modal-fade-',
   'page-fade-',
+  'preloader-exit-',
   'router-',
 ]
 
@@ -36,7 +37,7 @@ const buildClassMap = (rootDir: string): Map<string, string> => {
     resolve(rootDir, 'app/assets/css/variables.css'),
     resolve(rootDir, 'app/assets/css/main.css'),
     resolve(rootDir, 'app/assets/css/responsive.css'),
-    resolve(rootDir, 'app/assets/css/navigation.css'),
+    resolve(rootDir, 'app/assets/css/tailwind.css'),
   ]
 
   const map = new Map<string, string>()

@@ -13,21 +13,13 @@ const stats = computed(() => [
 <template>
   <section id="about" class="about-section">
     <div class="about-container">
-
-      <!-- Section Heading -->
       <div class="about-heading">
         <p class="section-eyebrow">{{ t.about.eyebrow }}</p>
         <h2 class="section-title">{{ t.about.title }}</h2>
       </div>
-
-      <!-- Main About Layout -->
-      <div class="about-layout">
-
-        <!-- Left: Description + Stats -->
-        <div class="about-left">
-
-          <!-- Paragraphs -->
-          <div class="about-description">
+      <div class="row g-4 g-lg-5 align-items-start">
+        <div class="about-left col-12 col-lg-7">
+          <div class="about-description space-y-4">
             <p
               v-for="(paragraph, index) in t.about.paragraphs"
               :key="index"
@@ -35,23 +27,21 @@ const stats = computed(() => [
               {{ paragraph }}
             </p>
           </div>
-
-          <!-- Stats Row -->
-          <div class="about-stats">
+          <div class="row g-3 mt-4">
             <div
               v-for="(stat, index) in stats"
               :key="index"
-              class="about-stat"
+              class="col-6 col-sm-3"
             >
-              <span class="about-stat-value">{{ stat.value }}</span>
-              <span class="about-stat-label">{{ stat.label }}</span>
+              <div class="about-stat flex h-full flex-col justify-center rounded-xl border border-(--color-border) bg-(--color-surface-card) p-4">
+                <span class="about-stat-value">{{ stat.value }}</span>
+                <span class="about-stat-label mt-1">{{ stat.label }}</span>
+              </div>
             </div>
           </div>
 
         </div>
-
-        <!-- Right: Professional Highlights -->
-        <div class="about-highlights">
+        <div class="about-highlights col-12 col-lg-5 flex flex-col gap-4">
           <article
             v-for="(highlight, index) in t.about.highlights"
             :key="index"
@@ -59,18 +49,15 @@ const stats = computed(() => [
           >
             <div class="about-highlight-header">
               <span class="about-highlight-icon" aria-hidden="true">
-                <!-- System Development (Layers) -->
                 <svg v-if="index === 0" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <polygon points="12 2 2 7 12 12 22 7 12 2" />
                   <polyline points="2 17 12 22 22 17" />
                   <polyline points="2 12 12 17 22 12" />
                 </svg>
-                <!-- Technical Problem Solving (Terminal) -->
                 <svg v-else-if="index === 1" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="4 17 10 11 4 5" />
                   <line x1="12" y1="19" x2="20" y2="19" />
                 </svg>
-                <!-- Business & System Analysis (Activity / Chart) -->
                 <svg v-else viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <line x1="18" y1="20" x2="18" y2="10" />
                   <line x1="12" y1="20" x2="12" y2="4" />

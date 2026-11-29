@@ -1,81 +1,42 @@
-
-/* =====================================================
-   DESIGN SYSTEM - SLATE & TEAL
-   Theme: Dark / Light
-   ===================================================== */
-
-
-/* =====================================================
-   01. DARK THEME (DEFAULT)
-   ===================================================== */
-
 :root,
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  /* -----------------------------------------
-     BACKGROUND & SURFACE
-     ----------------------------------------- */
-
-  --color-background: #0d0f12;
-  --color-surface: #14171c;
-  --color-surface-light: #1c2028;
-  --color-surface-card: #14171c;
-
-  /* -----------------------------------------
-     TEXT COLORS
-     ----------------------------------------- */
+  --color-background: #090d16;
+  --color-surface: #0e1523;
+  --color-surface-light: #151f32;
+  --color-surface-card: #0d1320;
 
   --color-heading: #f8fafc;
   --color-text: #cbd5e1;
-  --color-muted: #8b95a5;
+  --color-muted: #7e8da4;
   --color-text-secondary: #94a3b8;
 
-  /* -----------------------------------------
-     BRAND COLORS
-     ----------------------------------------- */
+  --primary-rgb: 59, 130, 246;
+  --secondary-rgb: 96, 165, 250;
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-secondary: #60a5fa;
+  --color-accent: #93c5fd;
 
-  --primary-rgb: 14, 165, 233;
-  --secondary-rgb: 56, 189, 248;
-  --color-primary: #0ea5e9;
-  --color-primary-hover: #0284c7;
-  --color-secondary: #38bdf8;
-  --color-accent: #7dd3fc;
+  --color-border: rgba(148, 163, 184, 0.13);
 
-  /* -----------------------------------------
-     BORDER COLORS
-     ----------------------------------------- */
-
-  --color-border: rgba(255, 255, 255, 0.08);
-
-  /* -----------------------------------------
-     NAVIGATION & INPUT
-     ----------------------------------------- */
-
-  --color-navbar: rgba(13, 15, 18, 0.92);
-  --color-input: #14171c;
-  --color-panel: #14171c;
-  --color-panel-gradient-from: #181c22;
-  --color-panel-gradient-to: #14171c;
-  --color-hero-status-bg: #14171c;
-  --color-navbar-mobile: rgba(13, 15, 18, 0.98);
-  --color-section-tinted: rgba(255, 255, 255, 0.02);
-  --color-note-bg: rgba(255, 255, 255, 0.03);
+  --color-navbar: rgba(9, 13, 22, 0.88);
+  --color-input: #0d1320;
+  --color-panel: #0d1320;
+  --color-panel-gradient-from: #11192a;
+  --color-panel-gradient-to: #0d1320;
+  --color-hero-status-bg: #0d1320;
+  --color-navbar-mobile: rgba(9, 13, 22, 0.98);
+  --color-section-tinted: rgba(14, 21, 35, 0.55);
+  --color-note-bg: rgba(21, 31, 50, 0.5);
   --color-body-gradient-primary: transparent;
   --color-body-gradient-secondary: transparent;
 
-  /* -----------------------------------------
-     SHADOW & EFFECTS
-     ----------------------------------------- */
-
-  --shadow-small: none;
-  --shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.3);
-  --shadow-glow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  --shadow-card: none;
-
-  /* -----------------------------------------
-     TYPOGRAPHY
-     ----------------------------------------- */
+  --shadow-small: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-medium: 0 10px 28px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  --shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 2px 10px rgba(0, 0, 0, 0.22);
 
   --font-primary: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-display: 'Syne', 'Plus Jakarta Sans', sans-serif;
@@ -86,221 +47,53 @@
   --font-size-heading: 36px;
   --font-size-display: 56px;
 
-  /* -----------------------------------------
-     LAYOUT & SPACING
-     ----------------------------------------- */
-
-  --container-width: 1200px;
-
-  --section-spacing: 100px;
-  --page-padding: 48px;
-
-  /* -----------------------------------------
-     BORDER RADIUS
-     ----------------------------------------- */
+  --container-width: 1180px;
+  --section-spacing: 96px;
+  --page-padding: 44px;
 
   --radius-small: 8px;
-  --radius-medium: 16px;
-  --radius-large: 24px;
+  --radius-medium: 12px;
+  --radius-large: 16px;
 
-  /* -----------------------------------------
-     TRANSITIONS
-     ----------------------------------------- */
-
-  --transition-default: 0.25s ease;
+  --transition-default: 0.22s cubic-bezier(0.16, 1, 0.3, 1);
 }
-
-
-/* =====================================================
-   02. LIGHT THEME
-   ===================================================== */
 
 :root[data-theme="light"] {
   color-scheme: light;
 
-  /* -----------------------------------------
-     BACKGROUND & SURFACE
-     ----------------------------------------- */
-
-  --color-background: #f7f6f3;
+  --color-background: #f8fafc;
   --color-surface: #ffffff;
-  --color-surface-light: #efede8;
+  --color-surface-light: #f1f5f9;
   --color-surface-card: #ffffff;
 
-  /* -----------------------------------------
-     TEXT COLORS
-     ----------------------------------------- */
+  --color-heading: #0f172a;
+  --color-text: #334155;
+  --color-muted: #64748b;
+  --color-text-secondary: #475569;
 
-  --color-heading: #14161a;
-  --color-text: #3a3f48;
-  --color-muted: #666c77;
-  --color-text-secondary: #666c77;
+  --primary-rgb: 37, 99, 235;
+  --secondary-rgb: 37, 99, 235;
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-secondary: #2563eb;
+  --color-accent: #1d4ed8;
 
-  /* -----------------------------------------
-     BRAND COLORS
-     ----------------------------------------- */
+  --color-border: rgba(15, 23, 42, 0.10);
 
-  --primary-rgb: 47, 95, 208;
-  --secondary-rgb: 91, 98, 112;
-  --color-primary: #2f5fd0;
-  --color-primary-hover: #2650b8;
-  --color-secondary: #5b6270;
-  --color-accent: #2650b8;
-
-  /* -----------------------------------------
-     BORDER COLORS
-     ----------------------------------------- */
-
-  --color-border: rgba(20, 22, 26, 0.12);
-
-  /* -----------------------------------------
-     NAVIGATION & INPUT
-     ----------------------------------------- */
-
-  --color-navbar: rgba(247, 246, 243, 0.92);
+  --color-navbar: rgba(248, 250, 252, 0.88);
   --color-input: #ffffff;
   --color-panel: #ffffff;
   --color-panel-gradient-from: #ffffff;
-  --color-panel-gradient-to: #f3f1ec;
-  --color-hero-status-bg: #efede8;
-  --color-navbar-mobile: rgba(247, 246, 243, 0.98);
-  --color-section-tinted: rgba(20, 22, 26, 0.03);
-  --color-note-bg: rgba(20, 22, 26, 0.04);
+  --color-panel-gradient-to: #f1f5f9;
+  --color-hero-status-bg: #f1f5f9;
+  --color-navbar-mobile: rgba(248, 250, 252, 0.98);
+  --color-section-tinted: rgba(241, 245, 249, 0.7);
+  --color-note-bg: rgba(241, 245, 249, 0.85);
   --color-body-gradient-primary: transparent;
   --color-body-gradient-secondary: transparent;
 
-  /* -----------------------------------------
-     SHADOW & EFFECTS
-     ----------------------------------------- */
-
-  --shadow-small: 0 1px 2px rgba(20, 22, 26, 0.05);
-  --shadow-medium: 0 8px 24px rgba(20, 22, 26, 0.08);
-  --shadow-glow: 0 8px 24px rgba(20, 22, 26, 0.10);
-  --shadow-card: 0 1px 2px rgba(20, 22, 26, 0.05);
+  --shadow-small: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-medium: 0 10px 26px rgba(15, 23, 42, 0.07);
+  --shadow-glow: 0 10px 26px rgba(15, 23, 42, 0.08);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04);
 }
-
-
-/* =====================================================
-   03. GLOBAL THEME APPLICATION
-   ===================================================== */
-
-html {
-  background: var(--color-background);
-  color-scheme: inherit;
-  scroll-behavior: smooth;
-
-  transition:
-    background-color var(--transition-default),
-    color var(--transition-default);
-}
-
-body {
-  background-color: var(--color-background);
-  color: var(--color-text);
-
-  transition:
-    background-color var(--transition-default),
-    color var(--transition-default);
-}
-
-
-/* =====================================================
-   04. TYPOGRAPHY
-   ===================================================== */
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--font-display);
-  color: var(--color-heading);
-  letter-spacing: -0.5px;
-}
-
-p {
-  color: var(--color-text);
-}
-
-
-/* =====================================================
-   05. NAVIGATION
-   ===================================================== */
-
-.navbar {
-  background: var(--color-navbar);
-  border-color: var(--color-border);
-}
-
-
-/* =====================================================
-   06. CARD SURFACES
-   ===================================================== */
-
-.skill-card,
-.project-card,
-.certification-card,
-.qualification-card,
-.experience-card,
-.education-card,
-.contact-card {
-  background: var(--color-surface-card);
-  border-color: var(--color-border);
-  box-shadow: var(--shadow-card);
-}
-
-
-/* =====================================================
-   07. FORM ELEMENTS
-   ===================================================== */
-
-input,
-textarea,
-select {
-  color: var(--color-text);
-  background: var(--color-input);
-  border-color: var(--color-border);
-}
-
-input::placeholder,
-textarea::placeholder {
-  color: var(--color-text-secondary);
-}
-
-
-/* =====================================================
-   08. THEME TRANSITIONS
-   ===================================================== */
-
-.navbar,
-.skill-card,
-.project-card,
-.certification-card,
-.qualification-card,
-.experience-card,
-.education-card,
-.contact-card,
-input,
-textarea,
-select {
-  transition:
-    background-color var(--transition-default),
-    color var(--transition-default),
-    border-color var(--transition-default),
-    box-shadow var(--transition-default);
-}
-
-/* =====================================================
-   09. DARK MODE - FLAT, NO GLOW
-   ===================================================== */
-
-:root .hero-section { background: transparent; }
-:root .about-section::before { display: none; }
-:root .menu-mesh-bg { display: none; }
-:root .project-card:hover,
-:root .experience-card:hover,
-:root .education-card:hover,
-:root .certification-card:hover,
-:root .about-highlight:hover { transform: none; border-color: rgba(var(--primary-rgb), 0.55); }
-

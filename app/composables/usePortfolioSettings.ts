@@ -24,7 +24,28 @@ export const usePortfolioSettings = () => {
   const t = computed(() => translations[locale.value])
 
   const setLocale = (value: Locale) => {
-    locale.value = value
+    if (locale.value === value) return
+
+    if (
+      typeof document === 'undefined' ||
+      window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+    ) {
+      locale.value = value
+      return
+    }
+
+    const root = document.documentElement
+    root.classList.add('is-locale-out')
+
+    window.setTimeout(() => {
+      locale.value = value
+      root.classList.remove('is-locale-out')
+      root.classList.add('is-locale-in')
+
+      window.setTimeout(() => {
+        root.classList.remove('is-locale-in')
+      }, 320)
+    }, 150)
   }
 
   const setTheme = (value: Theme) => {
@@ -78,8 +99,6 @@ export const usePortfolioSettings = () => {
       root.classList.remove('is-vt-active')
     })
   }
-
-  // onMounted hanya berjalan di client, sehingga localStorage / document aman dipakai.
   onMounted(() => {
     const savedLocale = localStorage.getItem(STORAGE_KEYS.locale)
     const savedTheme = localStorage.getItem(STORAGE_KEYS.theme)
@@ -90,8 +109,6 @@ export const usePortfolioSettings = () => {
     document.documentElement.dataset.theme = theme.value
     document.documentElement.lang = locale.value
   })
-
-  // Watcher hanya terpicu saat nilai berubah (aksi user di client).
   watch(locale, (value) => {
     localStorage.setItem(STORAGE_KEYS.locale, value)
     document.documentElement.lang = value
