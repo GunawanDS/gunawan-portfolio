@@ -607,6 +607,8 @@ export default {
         description: 'Integrated development environments used for web, mobile, and desktop engineering.',
         technologies: [
           { name: 'VS Code', icon: 'devicon-vscode-plain colored' },
+          { name: 'Cursor', svgIcon: 'cursor' },
+          { name: 'Antigravity', svgIcon: 'antigravity' },
           { name: 'Visual Studio', icon: 'devicon-visualstudio-plain colored' },
           { name: 'NetBeans', svgIcon: 'netbeans' },
         ],
@@ -626,6 +628,7 @@ export default {
         title: 'AI Tools & Workflow',
         description: 'AI assistants leveraged for engineering productivity, architecture, and problem solving.',
         technologies: [
+          { name: 'GitHub Copilot', svgIcon: 'copilot' },
           { name: 'ChatGPT', svgIcon: 'chatgpt' },
           { name: 'Claude', svgIcon: 'claude' },
           { name: 'Gemini', svgIcon: 'gemini' },
