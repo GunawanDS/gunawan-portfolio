@@ -28,3 +28,6 @@ logs
 frontend/
 backend/
 docs/
+
+# Personal certificate documents (kept local only)
+public/documents/certificates/
